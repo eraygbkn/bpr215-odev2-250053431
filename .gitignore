@@ -1,0 +1,15 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/workspace.xml
+.idea/dataSources/
+.idea/dataSources.local.xml
+out/
+
+# OS
+.DS_Store
+Thumbs.db
